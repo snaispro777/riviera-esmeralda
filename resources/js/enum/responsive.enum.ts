@@ -1,0 +1,7 @@
+export enum Responsive {
+    SMALL_WIDTH = 640,
+    MEDIUM_WIDTH = 768,
+    LARGE_WIDTH = 1024,
+    EXTRA_LARGE_WIDTH = 1280,
+    DOUBLE_EXTRA_LARGE_WIDTH = 1536
+}
